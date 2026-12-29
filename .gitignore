@@ -1,0 +1,59 @@
+# Dependencies
+/node_modules
+/.venv
+/env
+
+# Environment files
+.env
+*.env
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.temp
+
+# Local state files
+.strategy_state.json
+transcripts.tar.gz
+
+# Build artifacts
+/dist
+/build
+*.build
+
+# Node.js
+node_modules/
+.nyc_output/
+coverage/
+.nyc_output/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+.coverage
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Security
+*.key
+*.pem
+*.cert
+*.crt
+*.key.pem
